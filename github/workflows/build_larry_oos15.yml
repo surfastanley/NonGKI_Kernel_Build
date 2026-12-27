@@ -1,0 +1,20 @@
+name: Build OnePlus Nord CE 3 Lite 5G (OOS15 SukiSU Nova + SUSFS)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    uses: ./.github/workflows/build_kernel_template.yml
+    with:
+      PROFILE_NAME: larry_oos15.env
+      KERNELSU_VERSION: SukiSU-Nova
+      KERNELSU_METHOD: shell
+      HOOK_METHOD: normal
+      SUSFS_ENABLE: true
+      KPM_ENABLE: true
+      PACK_METHOD: Anykernel3
+      GENERATE_CHIP: qcom
+      BUILD_DEBUGGER: true
+      FREE_MORE_SPACE: tru
+      e
